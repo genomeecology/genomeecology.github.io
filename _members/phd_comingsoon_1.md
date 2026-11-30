@@ -1,5 +1,5 @@
 ---
-name: Joining Soon!
+name: PhD - Applications Open Now!
 image: images/photo.jpg
 description: PhD Student
 role: phd

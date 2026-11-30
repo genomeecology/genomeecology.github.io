@@ -1,41 +1,19 @@
-- title: PhD - Coming Soon!
+- title: PhD Position in Evolutionary Genomics of Transposable Elements
   subtitle: 
   group: featured
-  image: images/ads/phd.png
-  description: DDLS PhD 1
-  repo: 
+  image: images/projects/te-phylo.png
+  link: https://recruit.visma.com/spa/public/apply?guidAssignment=65ff182c-ee68-4f9e-a9b2-d7cdb44bed5e&description=True
+  description: Data-Driven Life Science PhD Position in Evolutionary Genomics of Transposable Elements
   tags:
     - PhD Position
-    - Advertisement coming soon
+    - Apply Now!
 
-- title: PhD - Coming Soon!
-  subtitle: 
-  group: featured
-  image: images/ads/phd.png
-  description: DDLS PhD 2
-  repo: 
-  tags:
-    - PhD Position
-    - Advertisement coming soon
-
-- title: Postdoc - Coming Soon!
+- title: Postdoc in AI for transposable elements (TEs), genome evolution and biodiversity
   subtitle: 
   group: featured
   image: images/ads/postdoc.png
-  link: 
-  description: DDLS Postdoc 1
-  repo: 
+  link: https://recruit.visma.com/spa/public/apply?guidAssignment=f9538e84-0320-4171-b25a-d11485467323&description=True
+  description: Data-Driven Life Science Postdoc Position in AI for transposable elements (TEs), genome evolution and biodiversity
   tags:
     - Postdoc
-    - Advertisement coming soon
-
-- title: Postdoc - Coming Soon!
-  subtitle: 
-  group: featured
-  image: images/ads/postdoc.png
-  link: 
-  description: DDLS Postdoc 2
-  repo: 
-  tags:
-    - Postdoc
-    - Advertisement coming soon
+    - Apply Now!
